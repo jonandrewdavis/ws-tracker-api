@@ -53,6 +53,7 @@ interface ErrorPayload {
 
 const ALLOWED_ORIGINS = [
 	'https://html-classic.itch.zone',
+	'https://html.itch.zone',
 	'https://andoodev.com',
 	'https://www.andoodev.com',
 	'https://androodev.com',
